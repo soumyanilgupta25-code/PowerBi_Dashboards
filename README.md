@@ -39,7 +39,7 @@ This is the mission control for the data job market. It showcases key KPIs like 
 
 ![Dashboard Page 1](/Images/Data_Dashboards_Page2.png)
 
-This is the deep-dive page. From the main dashboard, we can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
+This is the deep-dive page. From the main dashboard, we can drill through to this view to get specific details for a single job title(Here: Data Engineer), including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
 
 
 ## Conclusion
